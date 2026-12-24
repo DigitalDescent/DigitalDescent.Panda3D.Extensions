@@ -3,8 +3,8 @@
 		<Authors>Digital Descent</Authors>
 		<Copyright>Copyright (c) 2026 Digital Descent</Copyright>
 		<PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
-		<PackageProjectUrl>https://github.com/DigitalDescent/Panda3D.Extensions</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/DigitalDescent/Panda3D.Extensions</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/DigitalDescent/DigitalDescent.Panda3D.Extensions</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/DigitalDescent/DigitalDescent.Panda3D.Extensions</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageIcon>package-icon.png</PackageIcon>
