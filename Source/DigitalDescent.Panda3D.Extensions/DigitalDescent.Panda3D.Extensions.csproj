@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageDescription>System.Numerics, System.Drawing, and BinaryReader/Writer conversions for Panda3D math primitives.</PackageDescription>
+    <PackageTags>Panda3D;vectors;points;quaternions;matrices;System.Numerics;binary-serialization;game-development;3D</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Panda3D.Framework" Version="0.1.0-preview.13" />
+  </ItemGroup>
+
+</Project>
