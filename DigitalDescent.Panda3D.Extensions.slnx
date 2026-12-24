@@ -1,9 +1,14 @@
 <Solution>
   <Folder Name="/Solution Items/">
+    <File Path=".github/package-icon.png" />
     <File Path=".gitignore" />
     <File Path="LICENSE" />
     <File Path="README.md" />
     <File Path="Source/Directory.Build.props" />
+  </Folder>
+  <Folder Name="/Solution Items/Workflows/">
+    <File Path=".github/workflows/documentation.yml" />
+    <File Path=".github/workflows/dotnet.yml" />
   </Folder>
   <Folder Name="/Tests/">
     <Project Path="Tests/DigitalDescent.Panda3D.Extensions.Tests/DigitalDescent.Panda3D.Extensions.Tests.csproj" />
