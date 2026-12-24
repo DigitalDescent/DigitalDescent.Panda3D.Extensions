@@ -1,7 +1,7 @@
 using System.Numerics;
 using LPoint4f = Panda3D.Core.LPoint4f;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Point;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LPoint4fExtensionsTests

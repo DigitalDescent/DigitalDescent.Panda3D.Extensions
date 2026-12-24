@@ -1,7 +1,7 @@
 using System.Numerics;
 using LQuaterniond = Panda3D.Core.LQuaterniond;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Quaternion;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LQuaterniondExtensionsTests

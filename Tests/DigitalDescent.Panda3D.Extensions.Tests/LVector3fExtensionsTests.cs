@@ -1,7 +1,7 @@
 using System.Numerics;
 using LVector3f = Panda3D.Core.LVector3f;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Vectors;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LVector3fExtensionsTests

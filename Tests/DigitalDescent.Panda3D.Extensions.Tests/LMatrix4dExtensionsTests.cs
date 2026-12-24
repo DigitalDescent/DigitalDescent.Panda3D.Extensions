@@ -1,6 +1,6 @@
 using LMatrix4d = Panda3D.Core.LMatrix4d;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Matrix;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LMatrix4dExtensionsTests

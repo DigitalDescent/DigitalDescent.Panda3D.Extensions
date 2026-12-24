@@ -1,7 +1,7 @@
 using System.Numerics;
 using LVector4f = Panda3D.Core.LVector4f;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Vectors;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LVector4fExtensionsTests

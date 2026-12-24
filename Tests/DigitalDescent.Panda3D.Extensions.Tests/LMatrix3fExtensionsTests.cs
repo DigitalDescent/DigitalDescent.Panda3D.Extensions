@@ -1,6 +1,6 @@
 using LMatrix3f = Panda3D.Core.LMatrix3f;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Matrix;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LMatrix3fExtensionsTests

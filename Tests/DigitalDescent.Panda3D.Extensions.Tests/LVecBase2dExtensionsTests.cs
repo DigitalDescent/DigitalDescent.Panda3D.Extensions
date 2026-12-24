@@ -1,7 +1,7 @@
 using System.Numerics;
 using LVecBase2d = Panda3D.Core.LVecBase2d;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Vectors;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LVecBase2dExtensionsTests

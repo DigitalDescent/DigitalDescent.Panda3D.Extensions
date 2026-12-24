@@ -1,8 +1,7 @@
-using DigitalDescent.Panda3D.Extensions;
 using System.Numerics;
 using LQuaternionf = Panda3D.Core.LQuaternionf;
 
-namespace DigitalDescent.Panda3D.Extensions.Tests.Quaternion;
+namespace DigitalDescent.Panda3D.Extensions.Tests;
 
 [TestFixture]
 public sealed class LQuaternionfExtensionsTests
