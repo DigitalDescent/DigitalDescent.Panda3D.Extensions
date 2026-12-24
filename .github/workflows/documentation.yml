@@ -24,6 +24,14 @@ jobs:
       - name: Build documentation
         run: '"$RUNNER_TEMP/docfx/docfx" Documentation/docfx.json'
 
+      - name: Verify API reference
+        run: |
+          test -s Documentation/_site/api/DigitalDescent.Panda3D.Extensions.html
+          test -s Documentation/_site/api/DigitalDescent.Panda3D.Extensions.LVecBase4fExtensions.html
+          grep -q 'DigitalDescent.Panda3D.Extensions.html' Documentation/_site/api/index.html
+          grep -q 'name="docfx:tocrel" content="toc.html"' Documentation/_site/api/index.html
+          grep -q 'LVecBase4fExtensions' Documentation/_site/api/toc.html
+
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
