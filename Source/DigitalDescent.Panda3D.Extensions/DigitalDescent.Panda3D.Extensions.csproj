@@ -6,10 +6,11 @@
     <Nullable>enable</Nullable>
     <PackageDescription>System.Numerics, System.Drawing, and BinaryReader/Writer conversions for Panda3D math primitives.</PackageDescription>
     <PackageTags>Panda3D;vectors;points;quaternions;matrices;System.Numerics;binary-serialization;game-development;3D</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="$(MSBuildThisFileDirectory)..\..\README.md" Pack="true" PackagePath="\" />
+    <None Update="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 
   <ItemGroup>

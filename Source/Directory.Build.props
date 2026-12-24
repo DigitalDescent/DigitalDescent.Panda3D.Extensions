@@ -6,7 +6,6 @@
 		<PackageProjectUrl>https://github.com/DigitalDescent/DigitalDescent.Panda3D.Extensions</PackageProjectUrl>
 		<RepositoryUrl>https://github.com/DigitalDescent/DigitalDescent.Panda3D.Extensions</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
-		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageIcon>package-icon.png</PackageIcon>
 	</PropertyGroup>
 
